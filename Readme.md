@@ -10,7 +10,6 @@
 
 - 🎓 Currently pursuing a **Master's in Data Science** at the **University of Milano-Bicocca**, Milan, Italy (expected January 2028)
 - 🎓 **Bachelor's in Computer Science**, University of Sindh, Pakistan
-- 🔬 Sole author of a research paper on **explainable AI in medical imaging** (under major revision)
 - 🗄️ Background as a **database engineer** (SQL, PL/SQL, Oracle) before moving into machine learning
 - 📍 Based in **Milan, Italy**
 
