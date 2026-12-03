@@ -66,6 +66,15 @@ Classifies real US consumer finance complaints (CFPB, 2023–2024) into 5 produc
 
 `Python` `scikit-learn` `Sentence-Transformers` `NLTK` `TF-IDF` `LDA` `bootstrap CI`
 
+**[Knowledge Graph-Enhanced RAG for Academic Question Answering](https://github.com/samiwadh/Knowledge-Graph-Enhanced-RAG-System-for-Academic-Question-Answering-in-a-Data-Science-Curriculum)** · LLM / RAG
+Question-answering assistant over Data Science course material (University of Milano-Bicocca), comparing plain RAG with RAG enriched by a lightweight knowledge graph of courses and related concepts.
+- Ingested **118 lecture PDFs** from 3 courses and split them into **1,048 overlapping chunks** (500 words, 50-word overlap)
+- Embedded chunks with Sentence-BERT (all-MiniLM-L6-v2) and stored them in a **ChromaDB** vector database (cosine similarity)
+- Generated answers with a **local LLM (Llama 3 via Ollama)**, grounded in the top-5 retrieved chunks with course and file citations
+- Built a **20-question evaluation set** across the three courses to compare baseline RAG and KG-enhanced RAG
+
+`Python` `PyMuPDF` `Sentence-Transformers` `ChromaDB` `Ollama` `Llama 3` `RAG`
+
 **[Explainable Brain Tumor MRI Classification](https://www.kaggle.com/code/samiwadho/explainable-brain-tumor-classification-grad-cam)** · Computer vision · XAI
 Four-class MRI classifier (EfficientNetB0, transfer learning) with Grad-CAM analysis focused on misclassified scans; identified glioma–meningioma confusion as the main error mode.
 
