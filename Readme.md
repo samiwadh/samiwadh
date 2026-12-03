@@ -53,44 +53,44 @@ Django, FastAPI, Linux, Git, VS Code
   Trained ResNet50 (3 seeds) on 5 public medical imaging datasets across 4 modalities and evaluated Grad-CAM explanations against expert annotations (IoU, pointing game, bootstrap confidence intervals). Found that a brain MRI model with 0.880 balanced accuracy placed only ~4% of its attention on the tumour. Identified and corrected a spurious effect in my own preliminary pipeline.
 
 ---
-
 ## 🚀 Projects
 
-- **Explainable Brain Tumor MRI Classification (Grad-CAM)**
-  Deep learning medical imaging project using EfficientNetB0 with Grad-CAM explainability and targeted misclassification analysis to improve model interpretability.
-  👉 [View on Kaggle](https://www.kaggle.com/code/samiwadho/explainable-brain-tumor-classification-grad-cam)
+### ⭐ Featured
 
-- **Global & Italy SDI Analysis (1950–2021)**
-  Time-series analysis and forecasting of socio-demographic development indicators using statistical methods and visualization techniques.
-  🏅 Selected for publication on [DataPitch](https://datapitch.it/#pdf/global-burden-of-disease-to-sdi-analysis-socio-demographic-index-trends-19502021), curated by Prof. Andrea Nelson Mauro (University of Milano-Bicocca).
+**[ComplaintLens: Routing and Theme Discovery in Consumer Finance Complaints](https://github.com/samiwadh/complaintlens)** · NLP · team project
+Classifies real US consumer finance complaints (CFPB, 2023–2024) into 5 product teams and discovers complaint themes without labels.
+- Built the data pipeline from **1.24M complaints** down to a balanced, de-duplicated sample (20,000 sampled, 8.7% exact duplicates removed)
+- Found that **~7% of test complaints were near-copies of training complaints** (template letters); this leakage inflated macro-F1 by ~1 point, so I removed them with TF-IDF cosine similarity (≥ 0.90)
+- **TF-IDF + logistic regression: macro-F1 0.859** (95% bootstrap CI 0.846–0.873), beating sentence embeddings (all-MiniLM-L6-v2, 0.837) while training **18× faster**
+- *My part:* data collection, de-duplication and leakage analysis, pre-processing, and the classification task
 
-- **Knowledge Graph-Enhanced RAG for Academic Question Answering**
-  Curriculum-based question answering system combining Retrieval-Augmented Generation (RAG) with a Knowledge Graph to improve contextual and academic reasoning over course PDFs (University of Milano-Bicocca).
+`Python` `scikit-learn` `Sentence-Transformers` `NLTK` `TF-IDF` `LDA` `bootstrap CI`
 
-- **ML Classification of Spine Health for Predicting Lower Back Pain**
-  Machine learning project using biomechanical spinal features and multiple classifiers (Random Forest, Gradient Boosting, KNN) to predict spinal condition, with SMOTE-based imbalance handling.
+**[Explainable Brain Tumor MRI Classification](https://www.kaggle.com/code/samiwadho/explainable-brain-tumor-classification-grad-cam)** · Computer vision · XAI
+Four-class MRI classifier (EfficientNetB0, transfer learning) with Grad-CAM analysis focused on misclassified scans; identified glioma–meningioma confusion as the main error mode.
 
-- **Audio Keyword Recognition using Deep Learning**
-  CNN-based speech command recognition system using Log-Mel spectrograms, achieving 95%+ accuracy and outperforming transfer learning baselines (MobileNetV2).
+`PyTorch / Keras` `EfficientNet` `Grad-CAM` `Kaggle`
 
-- **Determinants of Financial Literacy Among Italian Adults (IACOFI 2023)**
-  Statistical and machine learning analysis of financial literacy in Italy using survey data, including regression modeling, clustering and feature engineering.
+**[Determinants of Financial Literacy Among Italian Adults](https://github.com/samiwadh/Determinants-of-Financial-Literacy-Among-Italian-Adults-Evidence-from-the-IACOFI-2023-Survey)** · Survey analytics · team project
+Bank of Italy IACOFI 2023 survey (~5,000 adults): cleaned non-response codes, built composite scores for financial knowledge, behaviour and attitudes (OECD/INFE framework) and a digital-finance score, then used multiple linear regression and K-Means (k = 3, elbow method, PCA) to identify groups at risk of low financial literacy, with an explicit discussion of correlation vs causation.
 
-- **Mental Health Data Integration & Analysis (Global Study)**
-  End-to-end data integration project combining WHO and World Bank datasets to analyze global mental health trends, including data cleaning, SQL storage and exploratory analysis.
+`Python` `pandas` `scikit-learn` `seaborn` `regression` `clustering`
 
-- **Multi-source Data Integration Project (US Retail Sales & Public Holiday Analysis)**
-  Data engineering pipeline integrating retail transaction data with a US public holiday API to study demand patterns and seasonal effects.
+**[Global & Italy SDI Analysis (1950–2021)](https://github.com/samiwadh/Global-Burden-of-Disease-Project)** · Time series
+Time-series analysis and forecasting of Socio-Demographic Index trends.
+🏅 Selected for publication on [DataPitch](https://datapitch.it/#pdf/global-burden-of-disease-to-sdi-analysis-socio-demographic-index-trends-19502021), curated by Prof. Andrea Nelson Mauro (University of Milano-Bicocca).
 
-- **Plant Disease Detection**
-  Deep learning-based image classification using CNNs (TensorFlow / Keras) for agricultural disease detection.
+`Python` `Statsmodels` `Plotly` `forecasting`
 
-- **Handwriting Recognition System**
-  CNN-based digit recognition system trained on image datasets for pattern recognition tasks.
+### 🧩 More projects
 
-- **Database & Automation Systems**
-  SQL Server, Oracle and C#-based systems for database management and automation workflows.
-
+| Project | What it does | Tools |
+|---|---|---|
+| [Drug API Integrator](https://github.com/samiwadh/Drug-API-Integrator) | Integrates heterogeneous drug data from the RxNorm and OpenFDA APIs into one quality-checked dataset | Python, REST APIs |
+| [Mental Health Data Integration](https://github.com/samiwadh/mental-health-data-integration-analysis) | Combines WHO and World Bank data in SQL to study mental health and socioeconomic factors, with data quality assessment | Python, SQL |
+| [US Retail Sales & Public Holidays](https://github.com/samiwadh/US-Retail-Sales-and-Public-Holidays-Analysis) | Pipeline joining retail transactions with a public-holiday API to analyse seasonal demand | Python, pandas, APIs |
+| [Audio Keyword Recognition](https://github.com/samiwadh/audio-keyword-recognition-dl) | CNN on Log-Mel spectrograms for speech commands (95%+ accuracy), compared with MobileNetV2 transfer learning | TensorFlow / Keras |
+| [Spine Health Classification](https://github.com/samiwadh/ML-Classification-of-Spine-Health-for-Predicting-Lower-Back-Pain) | Predicts spinal condition from biomechanical features with SMOTE for class imbalance; Gradient Boosted Trees ~87% accuracy | KNIME, scikit-learn |
 ---
 
 ## 💼 Experience
