@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Currently pursuing a **Master's in Data Science** at the **University of Milano-Bicocca**, Milan, Italy (expected January 2028)
+- 🎓 Currently pursuing a **Master's in Data Science** at the **University of Milano-Bicocca**, Milan, Italy (expected 2028)
 - 🎓 **Bachelor's in Computer Science**, University of Sindh, Pakistan
 - 🗄️ Background as a **database engineer** (SQL, PL/SQL, Oracle) before moving into machine learning
 - 📍 Based in **Milan, Italy**
@@ -49,7 +49,7 @@ Django, FastAPI, Linux, Git, VS Code
 
 ## 🔬 Research
 
-- **Accuracy Is Not Attention: Grad-CAM Lesion Localisation Across Medical Imaging Domains** *(sole author, under major revision)*
+- **Accuracy Is Not Attention: Grad-CAM Lesion Localisation Across Medical Imaging Domains** *(sole author, manuscript in preparation)*
   Trained ResNet50 (3 seeds) on 5 public medical imaging datasets across 4 modalities and evaluated Grad-CAM explanations against expert annotations (IoU, pointing game, bootstrap confidence intervals). Found that a brain MRI model with 0.880 balanced accuracy placed only ~4% of its attention on the tumour. Identified and corrected a spurious effect in my own preliminary pipeline.
 
 ---
@@ -71,14 +71,15 @@ Question-answering assistant over Data Science course material (University of Mi
 - Ingested **118 lecture PDFs** from 3 courses and split them into **1,048 overlapping chunks** (500 words, 50-word overlap)
 - Embedded chunks with Sentence-BERT (all-MiniLM-L6-v2) and stored them in a **ChromaDB** vector database (cosine similarity)
 - Generated answers with a **local LLM (Llama 3 via Ollama)**, grounded in the top-5 retrieved chunks with course and file citations
-- Built a **20-question evaluation set** across the three courses to compare baseline RAG and KG-enhanced RAG
+- Built a **20-question blind A/B evaluation** (answers shuffled, scored without knowing which system wrote them): both systems scored **4.40 / 5**
+- Traced the null result to **low KG coverage** (context added to only 3 of 20 questions) and run-to-run LLM variation; replaced an earlier auto-filled score of 3.0 vs 4.0
 
 `Python` `PyMuPDF` `Sentence-Transformers` `ChromaDB` `Ollama` `Llama 3` `RAG`
 
 **[Explainable Brain Tumor MRI Classification](https://www.kaggle.com/code/samiwadho/explainable-brain-tumor-classification-grad-cam)** · Computer vision · XAI
 Four-class MRI classifier (EfficientNetB0, transfer learning) with Grad-CAM analysis focused on misclassified scans; identified glioma–meningioma confusion as the main error mode.
 
-`PyTorch / Keras` `EfficientNet` `Grad-CAM` `Kaggle`
+`TensorFlow / Keras` `EfficientNet` `Grad-CAM` `Kaggle`
 
 **[Determinants of Financial Literacy Among Italian Adults](https://github.com/samiwadh/Determinants-of-Financial-Literacy-Among-Italian-Adults-Evidence-from-the-IACOFI-2023-Survey)** · Survey analytics · team project
 Bank of Italy IACOFI 2023 survey (~5,000 adults): cleaned non-response codes, built composite scores for financial knowledge, behaviour and attitudes (OECD/INFE framework) and a digital-finance score, then used multiple linear regression and K-Means (k = 3, elbow method, PCA) to identify groups at risk of low financial literacy, with an explicit discussion of correlation vs causation.
@@ -100,6 +101,7 @@ Time-series analysis and forecasting of Socio-Demographic Index trends.
 | [US Retail Sales & Public Holidays](https://github.com/samiwadh/US-Retail-Sales-and-Public-Holidays-Analysis) | Pipeline joining retail transactions with a public-holiday API to analyse seasonal demand | Python, pandas, APIs |
 | [Audio Keyword Recognition](https://github.com/samiwadh/audio-keyword-recognition-dl) | CNN on Log-Mel spectrograms for speech commands (95%+ accuracy), compared with MobileNetV2 transfer learning | TensorFlow / Keras |
 | [Spine Health Classification](https://github.com/samiwadh/ML-Classification-of-Spine-Health-for-Predicting-Lower-Back-Pain) | Predicts spinal condition from biomechanical features with SMOTE for class imbalance; Gradient Boosted Trees ~87% accuracy | KNIME, scikit-learn |
+
 ---
 
 ## 💼 Experience
@@ -109,6 +111,7 @@ Time-series analysis and forecasting of Socio-Demographic Index trends.
 - **AI Research Intern** – AIEYS (Oct 2024 – Mar 2025): model development, dataset preparation and evaluation
 - **Database Engineer** – FA Cyber Solutions (Feb 2022 – Feb 2023): built and managed SQL-based systems and reporting solutions
 - **Database Engineer Intern** – FA Cyber Solutions (Nov 2021 – Feb 2022): developed database solutions with C#, SQL and PL/SQL; created applications and reports with Oracle Forms
+
 ---
 
 ## 🎯 Goal
@@ -130,7 +133,6 @@ Seeking opportunities in:
 English (B2, IELTS) · Urdu & Sindhi (native) · Italian (beginner, learning)
 
 ---
-
 ## 🤝 Connect with Me
 
 <p align="left">
